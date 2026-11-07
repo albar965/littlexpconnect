@@ -113,11 +113,11 @@ bool XpConnect::fillSimConnectData(atools::fs::sc::SimConnectData& data, bool fe
                                                        dataRefs->weatherRegionChangeMode.valueInt()));
 
     // What time-source to use for downloading real-world weather. 0 == real-time (i.e. matches real-world right now), 1 == simulator time
-    userAircraft.properties.addProp(atools::util::Prop(atools::fs::sc::PROP_WEATHER_TIME_SRC,
+    userAircraft.properties.addProp(atools::util::Prop(atools::fs::sc::PROP_WEATHER_TIME_SOURCE,
                                                        dataRefs->weatherRegionTimeSource.valueInt()));
 
     // What system is currently controlling the weather. 0 = Preset, 1 = Real Weather, 2 = Controlpad, 3 = Plugin.
-    userAircraft.properties.addProp(atools::util::Prop(atools::fs::sc::PROP_WEATHER_SRC,
+    userAircraft.properties.addProp(atools::util::Prop(atools::fs::sc::PROP_WEATHER_SOURCE,
                                                        dataRefs->weatherRegionWeatherSource.valueInt()));
   }
 
