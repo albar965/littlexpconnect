@@ -47,7 +47,7 @@
 # =============================================================================
 
 # Define program version here VERSION_NUMBER_TODO
-VERSION_NUMBER=1.4.4.beta
+VERSION_NUMBER=1.4.5
 
 QT += core
 QT -= gui
